@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Starts the Akari installer: https://github.com/isleap9/Akari-shell
+source <(curl -fsSL https://raw.githubusercontent.com/isleap9/Akari-shell/main/install.sh)
